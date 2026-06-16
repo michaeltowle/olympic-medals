@@ -1,0 +1,5 @@
+# Bulky, redownloadable raw data (regenerate with scripts/fetch_data.sh)
+kaggle-olympedia/
+
+# OS / editor cruft
+.DS_Store
